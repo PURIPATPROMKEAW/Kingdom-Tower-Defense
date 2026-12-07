@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="entity.enemy.DarkKnightTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-07T21:52:23.875Z" hostname="PURICOM" time="0.01">
+  <properties/>
+  <testcase name="testBurnIgnoresArmor()" classname="entity.enemy.DarkKnightTest" time="0.002"/>
+  <testcase name="testArmorBlocksDamage()" classname="entity.enemy.DarkKnightTest" time="0.002"/>
+  <testcase name="testStats()" classname="entity.enemy.DarkKnightTest" time="0.001"/>
+  <testcase name="testArmorAlwaysTakesOneDamage()" classname="entity.enemy.DarkKnightTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

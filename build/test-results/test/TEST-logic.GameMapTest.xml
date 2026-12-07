@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="logic.GameMapTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-07T21:52:24.058Z" hostname="PURICOM" time="0.002">
+  <properties/>
+  <testcase name="testDistanceToPath()" classname="logic.GameMapTest" time="0.001"/>
+  <testcase name="testBuildable()" classname="logic.GameMapTest" time="0.0"/>
+  <testcase name="testWaypoints()" classname="logic.GameMapTest" time="0.0"/>
+  <testcase name="testOnPath()" classname="logic.GameMapTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

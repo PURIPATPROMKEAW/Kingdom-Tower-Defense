@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="entity.enemy.DemonBruteTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-07T21:52:23.886Z" hostname="PURICOM" time="0.009">
+  <properties/>
+  <testcase name="testStats()" classname="entity.enemy.DemonBruteTest" time="0.002"/>
+  <testcase name="testRageBelowHalfHp()" classname="entity.enemy.DemonBruteTest" time="0.002"/>
+  <testcase name="testNormalSpeedAboveHalfHp()" classname="entity.enemy.DemonBruteTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

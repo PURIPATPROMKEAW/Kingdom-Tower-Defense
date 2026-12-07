@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="entity.tower.BallistaTowerTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-07T21:52:23.940Z" hostname="PURICOM" time="0.008">
+  <properties/>
+  <testcase name="testName()" classname="entity.tower.BallistaTowerTest" time="0.001"/>
+  <testcase name="testShootsCorrectBullet()" classname="entity.tower.BallistaTowerTest" time="0.001"/>
+  <testcase name="testUpgrade()" classname="entity.tower.BallistaTowerTest" time="0.0"/>
+  <testcase name="testLongestRange()" classname="entity.tower.BallistaTowerTest" time="0.001"/>
+  <testcase name="testStartStats()" classname="entity.tower.BallistaTowerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

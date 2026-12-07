@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="entity.enemy.InfernoDragonTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-07T21:52:23.917Z" hostname="PURICOM" time="0.006">
+  <properties/>
+  <testcase name="testBurnIsHalved()" classname="entity.enemy.InfernoDragonTest" time="0.001"/>
+  <testcase name="testStats()" classname="entity.enemy.InfernoDragonTest" time="0.001"/>
+  <testcase name="testSlowLimit()" classname="entity.enemy.InfernoDragonTest" time="0.0"/>
+  <testcase name="testIsBoss()" classname="entity.enemy.InfernoDragonTest" time="0.0"/>
+  <testcase name="testStunIsHalved()" classname="entity.enemy.InfernoDragonTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

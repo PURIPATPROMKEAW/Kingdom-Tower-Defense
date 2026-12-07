@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="logic.GameLogicTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-07T21:52:24.011Z" hostname="PURICOM" time="0.046">
+  <properties/>
+  <testcase name="testNotEnoughMoney()" classname="logic.GameLogicTest" time="0.004"/>
+  <testcase name="testKillEnemyGivesReward()" classname="logic.GameLogicTest" time="0.002"/>
+  <testcase name="testWaveClearBonus()" classname="logic.GameLogicTest" time="0.002"/>
+  <testcase name="testStartWave()" classname="logic.GameLogicTest" time="0.001"/>
+  <testcase name="testGameOver()" classname="logic.GameLogicTest" time="0.001"/>
+  <testcase name="testSellTower()" classname="logic.GameLogicTest" time="0.001"/>
+  <testcase name="testTowersUnlockInOrder()" classname="logic.GameLogicTest" time="0.008"/>
+  <testcase name="testCannotBuildOnSameTile()" classname="logic.GameLogicTest" time="0.001"/>
+  <testcase name="testUnlockWaitsUntilWaveCleared()" classname="logic.GameLogicTest" time="0.001"/>
+  <testcase name="testUpgradeTower()" classname="logic.GameLogicTest" time="0.001"/>
+  <testcase name="testBuyTower()" classname="logic.GameLogicTest" time="0.002"/>
+  <testcase name="testHasBoss()" classname="logic.GameLogicTest" time="0.001"/>
+  <testcase name="testVictoryAfterLastWave()" classname="logic.GameLogicTest" time="0.008"/>
+  <testcase name="testOnlyArcherUnlockedAtStart()" classname="logic.GameLogicTest" time="0.001"/>
+  <testcase name="testCannotBuildOnPathOrDecoration()" classname="logic.GameLogicTest" time="0.001"/>
+  <testcase name="testStartValues()" classname="logic.GameLogicTest" time="0.001"/>
+  <testcase name="testEnemyReachEndLoseLives()" classname="logic.GameLogicTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

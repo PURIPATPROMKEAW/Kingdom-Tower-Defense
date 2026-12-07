@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="logic.WaveManagerTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-07T21:52:24.069Z" hostname="PURICOM" time="0.008">
+  <properties/>
+  <testcase name="testBossOnLastWave()" classname="logic.WaveManagerTest" time="0.0"/>
+  <testcase name="testCannotStartWhileSpawning()" classname="logic.WaveManagerTest" time="0.001"/>
+  <testcase name="testLaterWaveHasMoreTypes()" classname="logic.WaveManagerTest" time="0.001"/>
+  <testcase name="testSpawnOneByOne()" classname="logic.WaveManagerTest" time="0.001"/>
+  <testcase name="testFirstWaveOnlySoldiers()" classname="logic.WaveManagerTest" time="0.0"/>
+  <testcase name="testHpGetsStronger()" classname="logic.WaveManagerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

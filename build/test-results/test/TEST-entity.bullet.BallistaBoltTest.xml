@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="entity.bullet.BallistaBoltTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-07T21:52:23.809Z" hostname="PURICOM" time="0.007">
+  <properties/>
+  <testcase name="testFasterThanArrow()" classname="entity.bullet.BallistaBoltTest" time="0.003"/>
+  <testcase name="testHeavyDamage()" classname="entity.bullet.BallistaBoltTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
